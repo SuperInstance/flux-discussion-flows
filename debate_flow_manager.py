@@ -17,6 +17,7 @@ import subprocess
 import threading
 import time
 import uuid
+import requests
 from dataclasses import dataclass, field
 from datetime import datetime
 from typing import Any, Optional
