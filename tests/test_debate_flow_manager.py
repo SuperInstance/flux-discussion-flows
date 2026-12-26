@@ -1,14 +1,7 @@
 """Tests for the debate flow manager (debate_flow_manager.py)."""
 
-import os
-import sys
-
-import pytest
-
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-
-import debate_flow_manager  # noqa: E402
-from debate_flow_manager import DebateFlowManager, DebateFlowResult  # noqa: E402
+import debate_flow_manager
+from debate_flow_manager import DebateFlowManager, DebateFlowResult
 
 
 class _FakeResponse:

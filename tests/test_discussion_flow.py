@@ -1,13 +1,8 @@
 """Tests for the structured discussion flow (agent.py)."""
 
-import os
-import sys
-
 import pytest
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-
-from agent import DiscussionFlow, Participant  # noqa: E402
+from agent import DiscussionFlow, Participant
 
 
 @pytest.fixture()

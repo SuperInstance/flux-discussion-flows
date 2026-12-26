@@ -4,15 +4,10 @@ The project is not installed by CI in a way that puts the repository root on
 sys.path for a bare interpreter, so the root is added explicitly here.
 """
 
-import os
-import sys
-
 import pytest
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-
-import debate_rooms  # noqa: E402
-from debate_rooms import DebateRoom, DebateRoomManager  # noqa: E402
+import debate_rooms
+from debate_rooms import DebateRoom, DebateRoomManager
 
 
 @pytest.fixture()
