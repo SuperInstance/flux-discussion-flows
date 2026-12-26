@@ -21,6 +21,8 @@ from dataclasses import dataclass, field
 from datetime import datetime
 from typing import Any, Optional
 
+import requests
+
 from debate_flow import DebateFlow, DeepInfraClient, Argument
 from debate_rooms import DebateRoom, DebateRoomManager, create_debate_room
 from implementer import DiscussionImplementer
